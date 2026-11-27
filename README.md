@@ -201,6 +201,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Audio & Media
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
+- [music-for-robots](https://github.com/luchtan-GIT/m4r-data) - Turn-0 & mid-session blind-listening plugin and MCP server delivering 72 live unquantized compositions (CC-BY-4.0) with open Audio-LLM conditioning benchmarks (`/plugin marketplace add luchtan-GIT/m4r-data`)
 
 ### Design UX
 - [brand-guardian](./plugins/brand-guardian)
